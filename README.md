@@ -82,6 +82,7 @@ Milestone 1: Project Proposal (Software Engineering, CSC-225)
 ## Contributors
 | Name | Roll No. | Email |
 |------|----------|-------|
+|Mehreen Fatima|BSCS-2025-26|mehreenfatimaf157@gmail.com|
 | Sameer Hayat |BSCS-2025-50 | bscs25f50@namal.edu.pk|
 | Muhammad Umair|BSCS-2025-41 | muhammad.umaircs7@gmail.com| 
 
