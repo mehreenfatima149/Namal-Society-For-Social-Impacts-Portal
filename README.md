@@ -21,7 +21,7 @@ the Blood Wing Head), General Body members, blood donors and local people who ne
 - Addition of General Body members by the Core Body
 
 **Blood Donation Wing**
-- Donors (Namal students) register once in the portal 
+- Donors  register once in the portal 
 - Donor records, managed by the Blood Wing Head (view access for Patrons, Co-patrons 
   and the Core Body) 
 - Donor list with a green Eligible or red Ineligible status box 
