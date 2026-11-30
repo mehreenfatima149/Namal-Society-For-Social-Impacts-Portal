@@ -33,8 +33,8 @@ the Blood Wing Head), General Body members, blood donors and local people who ne
   urgency) 
 - Instant notification in the portal and by email to all matching eligible donors and the 
   Blood Wing Head 
-- The first donor who accepts is linked to the request (Open to Matched), and the requester 
-  sees the donor's details 
+- The first donor who accepts blood request is linked to the request (Open to Matched), and the requester 
+  sees the donor's details (name, Contact number) 
 - Request marked Completed after the donation, and reopened automatically if the donor 
   does not reach the hospital in time 
 - Blood arrangement by the Blood Wing Head if no donor accepts 
