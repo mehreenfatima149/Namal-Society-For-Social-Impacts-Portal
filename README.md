@@ -21,14 +21,6 @@ the Blood Wing Head), General Body members, blood donors and local people who ne
 - Addition of General Body members by the Core Body
 
 **Blood Donation Wing**
-- Donor records, editable only by the Blood Wing Head
-- Donors are removed from the available list for 3 months after donating
-- Upload of medical reports of donors
-- Records of donors and recipients with filters (for example, 1 month or 1 year)
-- Chat feature through which local users request blood
-- Blood arrangement by the Blood Wing Head
-
-**Educational Wing**
 - Donors (Namal students) register once in the portal 
 - Donor records, managed by the Blood Wing Head (view access for Patrons, Co-patrons 
   and the Core Body) 
