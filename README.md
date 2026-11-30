@@ -29,23 +29,23 @@ the Blood Wing Head), General Body members, blood donors and local people who ne
 - Blood arrangement by the Blood Wing Head
 
 **Educational Wing**
--Donors (Namal students) register once in the portal 
--Donor records, managed by the Blood Wing Head (view access for Patrons, Co-patrons 
- and the Core Body) 
--Donor list with a green Eligible or red Ineligible status box 
--Donors become ineligible for about 3 months after donating and eligible again 
-automatically 
--Upload of medical reports of donors 
--Records of donors and donations with filters (for example, 1 month or 1 year) 
--Blood request form through which local people request blood (blood group, hospital and 
-urgency) 
--Instant notification in the portal and by email to all matching eligible donors and the 
-Blood Wing Head 
--The first donor who accepts is linked to the request (Open to Matched), and the requester 
-sees the donor's details 
--Request marked Completed after the donation, and reopened automatically if the donor 
-does not reach the hospital in time 
--Blood arrangement by the Blood Wing Head if no donor accepts 
+- Donors (Namal students) register once in the portal 
+- Donor records, managed by the Blood Wing Head (view access for Patrons, Co-patrons 
+  and the Core Body) 
+- Donor list with a green Eligible or red Ineligible status box 
+- Donors become ineligible for about 3 months after donating and eligible again 
+  automatically 
+- Upload of medical reports of donors 
+- Records of donors and donations with filters (for example, 1 month or 1 year) 
+- Blood request form through which local people request blood (blood group, hospital and 
+  urgency) 
+- Instant notification in the portal and by email to all matching eligible donors and the 
+  Blood Wing Head 
+- The first donor who accepts is linked to the request (Open to Matched), and the requester 
+  sees the donor's details 
+- Request marked Completed after the donation, and reopened automatically if the donor 
+  does not reach the hospital in time 
+- Blood arrangement by the Blood Wing Head if no donor accepts 
 
 ### Project Status
 Milestone 2: Software Requirements specification (Software Engineering, CSC-225)
