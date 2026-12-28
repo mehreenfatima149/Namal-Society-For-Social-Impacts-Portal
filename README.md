@@ -78,7 +78,7 @@ Milestone 2: Software Requirements specification (Software Engineering, CSC-225)
 - Nginx, PM2 and Let's Encrypt
 - Brevo (free plan) or a similar email service
   
-**Prototype Link**
+### Prototype Link
 
 - https://www.figma.com/proto/aPoVE7vB5SKKQiy09sNZ1U/NSSI-Portal?node-id=34-741&starting-point-node-id=34%3A741&t=FKYYiaJAnnrlSUFn-1
 
